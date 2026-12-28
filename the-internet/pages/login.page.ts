@@ -14,4 +14,8 @@ export class LoginPage {
   async expectFlash(message: RegExp) {
     await expect(this.page.locator('#flash')).toContainText(message);
   }
+
+  async logout() {
+    await this.page.getByRole('link', { name: /logout/i }).click();
+  }
 }
