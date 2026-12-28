@@ -8,7 +8,7 @@ test('login with valid credentials', async ({ login, page }) => {
   await login.expectFlash(/You logged into a secure area!/);
 });
 
-test('reject invalid   credentials', async ({ login }) => {
+test('reject invalid credentials', async ({ login }) => {
   await login.open();
   await login.login(invalidCredentials.username, invalidCredentials.password);
   await login.expectFlash(/Your username is invalid!/);
