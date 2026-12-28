@@ -62,3 +62,15 @@ Traces, screenshots, videos and HTML reports are generated on test runs accordin
 - Do not use real personal information or production credentials on public demo sites.
 - The Internet login credentials are published by the demo site itself (`tomsmith` / `SuperSecretPassword!`).
 - For a focused run, use `npx playwright test tests/auth.spec.ts` from the relevant project folder.
+
+## Git Learning
+
+This project is connected to GitHub.
+
+Currently practising:
+- Git initialization
+- Git commits
+- Branch creation
+- Branch switching
+- Push and pull
+- Pull requests
