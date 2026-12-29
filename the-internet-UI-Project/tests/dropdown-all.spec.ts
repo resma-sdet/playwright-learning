@@ -1,6 +1,6 @@
 
 import { test, expect } from '@playwright/test';
-import { DropdownPage } from '../pages/dropdown.page.js';
+import { DropdownPage } from '../pages/dropdown.page';
 
 test.describe('Dropdown Functionality', () => {
 
