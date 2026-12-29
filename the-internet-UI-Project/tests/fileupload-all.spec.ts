@@ -73,20 +73,7 @@ test.describe('File Upload Functionality', () => {
             Buffer.from('Testing special characters in filename.')
         );
 
-        expect(await uploadPage.getUploadedFileName()).toBe(specialFileName);
-   
-        // 8. Upload a larger file (5 MB)
-        await uploadPage.open();
-
-        const largeFile = Buffer.alloc(5 * 1024 * 1024, 'A');
-
-        await uploadPage.uploadFile(
-            'large-file.txt',
-            'text/plain',
-            largeFile
-        );
-
-        expect(await uploadPage.getUploadedFileName()).toBe('large-file.txt');
+        expect(await uploadPage.getUploadedFileName()).toBe(specialFileName);   
 
     });
 

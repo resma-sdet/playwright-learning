@@ -50,6 +50,7 @@ export class FileUploadPage {
 
     // Get uploaded filename
     async getUploadedFileName() {
-        return (await this.uploadedFile.textContent())?.trim();
-    }
+    await this.uploadedFile.waitFor({ state: 'visible' });
+    return (await this.uploadedFile.textContent())?.trim();
+}
 }
