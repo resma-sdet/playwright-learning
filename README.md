@@ -1,76 +1,24 @@
-# Playwright Learning – Two Complete Practice Projects
+# QA Automation Portfolio
 
-This repository contains two independent Playwright + TypeScript projects:
-- `automation-exercise/` – UI and API practice against Automation Exercise.
-- `the-internet/` – UI interaction practice against The Internet.
+A collection of software test automation projects demonstrating UI and API testing using modern automation frameworks.
 
-## Requirements
-- Node.js 20 or later
-- npm
-- Chromium (installed through Playwright)
+## Projects
 
-## Setup
-```bash
-npm install
-npx playwright install chromium
-cp .env.example .env
-```
+### 1. Playwright UI Automation – The Internet
+- Technology: Playwright, TypeScript
+- Focus: UI automation, locators, Page Object Model, browser interactions, and end-to-end testing.
 
-## Run all tests
-```bash
-npm test
-```
+### 2. Playwright API Automation – Automation Exercise
+- Technology: Playwright, TypeScript
+- Focus: REST API testing, HTTP methods, response validation, and API test automation.
 
-## Run one project
-```bash
-npm run test:exercise
-npm run test:internet
-```
+### 3. REST Assured API Automation – Automation Exercise
+- Technology: Java, REST Assured, TestNG, Maven
+- Status: Planned.
 
-Each subproject has its own `playwright.config.ts`. Run from its directory for its local config:
-```bash
-cd automation-exercise
-npx playwright test
-```
-or
-```bash
-cd the-internet
-npx playwright test
-```
+## Repository Structure
 
-## Reports and debugging
-```bash
-npx playwright show-report
-npx playwright test --headed
-npx playwright test --debug
-npx playwright test --ui
-```
-Traces, screenshots, videos and HTML reports are generated on test runs according to each config.
+- `playwright-ui-automation-the-internet`
+- `playwright-api-automation-automation-exercise`
+- `rest-assured-api-automation-automation-exercise`
 
-## Architecture
-- `pages/`: Page Object Model classes; locators and page actions live here.
-- `fixtures/`: reusable typed fixtures that provide page objects.
-- `tests/`: readable test scenarios.
-- `test-data/`: test credentials and user data.
-- `utils/`: reusable helpers.
-- `api/`: API client wrappers and API tests (Automation Exercise).
-
-## Notes
-- These are live public demo websites. Availability, content, and selectors can change.
-- The Automation Exercise registration test creates and then deletes a unique account.
-- The duplicate-email test uses a commonly used demo address and may behave differently if the site data changes.
-- Do not use real personal information or production credentials on public demo sites.
-- The Internet login credentials are published by the demo site itself (`tomsmith` / `SuperSecretPassword!`).
-- For a focused run, use `npx playwright test tests/auth.spec.ts` from the relevant project folder.
-
-## Git Learning
-
-This project is connected to GitHub.
-
-Currently practising:
-- Git initialization
-- Git commits
-- Branch creation
-- Branch switching
-- Push and pull
-- Pull requests
