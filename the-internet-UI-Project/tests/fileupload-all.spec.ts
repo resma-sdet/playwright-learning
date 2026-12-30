@@ -74,7 +74,5 @@ test.describe('File Upload Functionality', () => {
         );
 
         expect(await uploadPage.getUploadedFileName()).toBe(specialFileName);   
-
     });
-
 });
