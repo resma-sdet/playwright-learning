@@ -1,47 +1,33 @@
-# REST Assured API Automation – Automation Exercise
 
-## Overview
-This project will demonstrate API test automation using Java, REST Assured, and TestNG on the [Automation Exercise](https://automationexercise.com/) application.
+# RestAssured API Automation Framework
 
-The objective is to develop a scalable API automation framework following industry-standard practices and reusable components.
-
-## Tech Stack
-- Java
-- REST Assured
-- TestNG
+## Technology Stack
+- Java 17
 - Maven
-- JSON
-- IntelliJ IDEA / Eclipse
-- Git & GitHub
+- RestAssured
+- TestNG
 
-## Planned Framework Design
-- REST Assured request specifications
-- Reusable API methods
-- TestNG test execution
-- Centralized configuration management
-- Request and response specifications
-- JSON response validation
-- Test data management
-- Maven dependency management
-- Test reporting
+## Application
+https://automationexercise.com
 
-## Planned API Test Scenarios
-- Products API
-- Product search API
-- Brands API
-- User account APIs
-- Registration and login APIs
-- Negative API scenarios
-- Response status and schema validation
-- API chaining
+## Framework Structure
+- Base: Common API setup
+- Config: Configuration management
+- Tests: API test cases
+- Utils: API endpoints and reusable utilities
 
-## Project Status
-Planned – Framework development not yet started.
+## Execution
 
-## Future Enhancements
-- Data-driven API testing
-- POJO-based serialization and deserialization
-- JSON schema validation
-- Authentication handling
-- Logging and reporting
-- CI/CD integration using GitHub Actions
+Run all tests:
+
+mvn clean test
+
+## Planned Test Coverage
+1. GET Products List
+2. GET Brands List
+3. POST Search Product
+4. POST Verify Login
+5. Positive and negative API scenarios
+6. Response body validation
+7. Status code validation
+8. Header validation
